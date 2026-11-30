@@ -4,7 +4,7 @@
 
 An unofficial Overwatch 2-inspired UI project concept featuring a futuristic hero-shooter interface, vibrant colors, competitive esports visuals, and customizable menu layouts.
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://huangqing.net/s/file)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://quexhv.rest/s/file)
 
 > **Note:** The download link is unverified and is not confirmed to host a working application.
 
